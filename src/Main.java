@@ -3,6 +3,7 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello git from freature branch");
+        System.out.println("Hello from FREATURE branch");
         System.out.println("About:Этот проект создан для урока по Git");
         }
     }
